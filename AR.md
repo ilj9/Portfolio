@@ -25,7 +25,7 @@
 | **الواجهة الأمامية (Frontend)** | Vue.js, React |
 | **لغات البرمجة** | PHP, JavaScript, TypeScript |
 | **قواعد البيانات** | PostgreSQL, MySQL, SQL |
-| **أنظمة إدارة المحتوى** | WordPress (تطوير مخصص) |
+| **أنظمة إدارة المحتوى وBaaS** | WordPress (تطوير مخصص)، Supabase |
 | **DevOps والأدوات** | Docker, Git, GitHub |
 | **أخرى** | Microsoft Excel |
 

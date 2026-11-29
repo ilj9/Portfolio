@@ -23,7 +23,7 @@ I’m comfortable working across different environments and technologies, with a
 | **Frontend** | Vue.js, React |
 | **Languages** | PHP, JavaScript, TypeScript |
 | **Databases** | PostgreSQL, MySQL, SQL |
-| **CMS** | WordPress (Custom Development) |
+| **CMS & BaaS** | WordPress (Custom Development), Supabase |
 | **DevOps & Tools** | Docker, Git, GitHub |
 | **Other** | Microsoft Excel |
 

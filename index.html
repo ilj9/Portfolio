@@ -11,7 +11,7 @@
         content="مطوّر ويب متكامل متخصص في تقنيات Laravel وNode.js وVue وReact. أبني تطبيقات ويب موثوقة وقابلة للتوسع للشركات ومنصات التقنية التعليمية.">
     <meta name="author" content="عبدالملك علي">
     <meta name="keywords"
-        content="عبدالملك علي, مطوّر ويب متكامل, Full-Stack Web Developer, Laravel, Node.js, NestJS, Express.js, Vue.js, React, TypeScript, PHP, PostgreSQL, MySQL, تطوير ووردبريس, EdTech, الخليج, المملكة العربية السعودية">
+        content="عبدالملك علي, مطوّر ويب متكامل, Full-Stack Web Developer, Laravel, Node.js, NestJS, Express.js, Vue.js, React, TypeScript, PHP, PostgreSQL, MySQL, Supabase, تطوير ووردبريس, EdTech, الخليج, المملكة العربية السعودية">
     <meta name="robots" content="index, follow, max-image-preview:large">
     <link rel="canonical" href="https://ilj9.github.io/portfolio">
 
@@ -55,7 +55,7 @@
             "knowsAbout": [
                 "Laravel", "Node.js", "Express.js", "NestJS", "Vue.js", "React",
                 "PHP", "JavaScript", "TypeScript", "PostgreSQL", "MySQL",
-                "WordPress Development", "Docker", "Git"
+                "WordPress Development", "Docker", "Git", "Supabase"
             ],
             "sameAs": [
                 "https://github.com/ilj9"
@@ -90,8 +90,7 @@
         <!-- HEADER -->
         <header class="site-header" x-data="{ open: false }" @keydown.escape.window="open = false">
             <a class="brand" href="#الرئيسية" aria-label="عبدالملك علي - الصفحة الرئيسية">
-                <img class="brand-logo" width="42" src="assets/images/logos/Logo inverted.png"
-                    alt="شعار عبدالملك علي">
+                <img class="brand-logo" width="42" src="assets/images/logos/Logo inverted.png" alt="شعار عبدالملك علي">
             </a>
 
             <!-- Mobile menu toggle -->
@@ -124,7 +123,8 @@
                         تطبيقات موثوقة،<br />تُبنى من <em class="accent">البداية للنهاية.</em>
                     </h1>
                     <p class="hero-intro">
-                        أنا عبدالملك علي، مطوّر ويب متكامل (Full-Stack) متخصص في بناء تطبيقات ويب موثوقة وقابلة للتوسع تبسط عمليات الشركات وتؤتمت سير أعمالها.
+                        أنا عبدالملك علي، مطوّر ويب متكامل (Full-Stack) متخصص في بناء تطبيقات ويب موثوقة وقابلة للتوسع
+                        تبسط عمليات الشركات وتؤتمت سير أعمالها.
                     </p>
                     <div class="hero-actions">
                         <a class="button button-primary" href="#أعمال">
@@ -182,21 +182,26 @@
                         01 / <span>نبذة عني</span>
                     </p>
                     <h2>
-                        كتابة الكود مجرد<br />جزء من <em class="accent">العمل.</em>
+                        أكثر من مجرد<br />كتابة <em class="accent">كود.</em>
                     </h2>
                 </div>
                 <div class="about-content reveal" x-data x-intersect.once="$el.classList.add('is-visible')">
                     <p class="about-lead">
-                        أنا مطوّر ويب متكامل (Full-Stack)، لدي خبرة في بناء تطبيقات ويب موثوقة تساعد الشركات على تبسيط عملياتها وأتمتة سير أعمالها.
+                        أنا مطوّر ويب متكامل (Full-Stack)، لدي خبرة في بناء تطبيقات ويب موثوقة تساعد الشركات على تبسيط
+                        عملياتها وأتمتة سير أعمالها.
                     </p>
                     <p class="body-copy">
-                        بحكم عملي في قطاع التقنية التعليمية (EdTech) في منطقة الخليج، أتفهّم تحديات واحتياجات المنصات التعليمية، وبيئة الأعمال بشكل عام.
+                        بحكم عملي في قطاع التقنية التعليمية (EdTech) في منطقة الخليج، أتفهّم تحديات واحتياجات المنصات
+                        التعليمية، وبيئة الأعمال بشكل عام.
                     </p>
                     <p class="body-copy">
-                        عملي لا يقتصر على كتابة الكود؛ فأنا أتولّى مسؤولية دورة حياة تطوير البرمجيات (SDLC) بالكامل، بدءًا من فهم المتطلبات وتصميم الحلول، مرورًا بالتطوير والاختبار والنشر، وصولًا إلى الصيانة المستمرة، لأقدّم تطبيقات متينة وقابلة للتوسع وسهلة الصيانة.
+                        عملي لا يقتصر على كتابة الكود؛ فأنا أتولّى مسؤولية دورة حياة تطوير البرمجيات (SDLC) بالكامل،
+                        بدءًا من فهم المتطلبات وتصميم الحلول، مرورًا بالتطوير والاختبار والنشر، وصولًا إلى الصيانة
+                        المستمرة، لأقدّم تطبيقات متينة وقابلة للتوسع وسهلة الصيانة.
                     </p>
                     <p class="body-copy">
-                        كما أستعين بأدوات الذكاء الاصطناعي لتسريع التطوير ورفع الإنتاجية، مع الحفاظ على جودة الكود من خلال المراجعة الدقيقة والاختبار والتحسين المستمر.
+                        كما أستعين بأدوات الذكاء الاصطناعي لتسريع التطوير ورفع الإنتاجية، مع الحفاظ على جودة الكود من
+                        خلال المراجعة الدقيقة والاختبار والتحسين المستمر.
                     </p>
                     <a class="underlined-link" href="#تواصل"><span>لنتواصل معًا</span><span
                             aria-hidden="true">↖</span></a>
@@ -254,9 +259,10 @@
                             </ul>
                         </div>
                         <div class="skill-row">
-                            <h4>إدارة المحتوى</h4>
+                            <h4>إدارة المحتوى وBaaS</h4>
                             <ul class="tags">
                                 <li>WordPress (تطوير مخصص)</li>
+                                <li>Supabase</li>
                             </ul>
                         </div>
                         <div class="skill-row">
@@ -343,7 +349,9 @@
                                         <span class="v1-badge">اليوم</span>
                                         <span class="v1-stat">4 منجزة</span>
                                     </div>
-                                    <div class="v1-progress"><div class="v1-progress-bar"></div></div>
+                                    <div class="v1-progress">
+                                        <div class="v1-progress-bar"></div>
+                                    </div>
                                 </div>
                                 <div class="v1-card v1-card-c">
                                     <div class="v1-line"></div>
@@ -361,7 +369,8 @@
                                 <span class="project-index">01</span>
                             </div>
                             <p class="project-description">
-                                تطبيق ويب لإدارة الإنتاجية الشخصية اليومية، يشمل المهام والملاحظات والروابط المحفوظة والأهداف والمصروفات والمواعيد وغيرها.
+                                تطبيق ويب لإدارة الإنتاجية الشخصية اليومية، يشمل المهام والملاحظات والروابط المحفوظة
+                                والأهداف والمصروفات والمواعيد وغيرها.
                             </p>
                         </article>
 
@@ -434,8 +443,7 @@
 
                         <!-- Project 4 -->
                         <article class="project-card reveal" x-data x-intersect.once="$el.classList.add('is-visible')">
-                            <a class="project-visual visual-four" href="#أعمال"
-                                aria-label="مشروع صيانة نظام قديم">
+                            <a class="project-visual visual-four" href="#أعمال" aria-label="مشروع صيانة نظام قديم">
                                 <div class="visual-label">مشروع / 04</div>
                                 <div class="v4-matrix"></div>
                                 <div class="v4-console">
@@ -479,8 +487,7 @@
 
                         <!-- Project 5 -->
                         <article class="project-card reveal" x-data x-intersect.once="$el.classList.add('is-visible')">
-                            <a class="project-visual visual-five" href="#أعمال"
-                                aria-label="مشروع نظام إدارة فنادق">
+                            <a class="project-visual visual-five" href="#أعمال" aria-label="مشروع نظام إدارة فنادق">
                                 <div class="visual-label">مشروع / 05</div>
                                 <div class="v5-calendar">
                                     <div class="v5-days">
@@ -525,8 +532,7 @@
                         <!-- Project 6 -->
                         <article class="project-card project-wide reveal" x-data
                             x-intersect.once="$el.classList.add('is-visible')">
-                            <a class="project-visual visual-six" href="#أعمال"
-                                aria-label="مشروع نظام إدارة متجر بقالة">
+                            <a class="project-visual visual-six" href="#أعمال" aria-label="مشروع نظام إدارة متجر بقالة">
                                 <div class="visual-label">مشروع / 06</div>
                                 <div class="v6-container">
                                     <div class="v6-term">
@@ -546,7 +552,9 @@
                                         <div class="v6-metric-card">
                                             <span class="v6-m-label">المخزون النشط</span>
                                             <span class="v6-m-val">99.8%</span>
-                                            <div class="v6-m-bar"><div class="v6-m-fill" style="width: 88%;"></div></div>
+                                            <div class="v6-m-bar">
+                                                <div class="v6-m-fill" style="width: 88%;"></div>
+                                            </div>
                                         </div>
                                         <div class="v6-metric-card">
                                             <span class="v6-m-label">الطلبات / اللحظية</span>
@@ -565,7 +573,8 @@
                                 <span class="project-index">06</span>
                             </div>
                             <p class="project-description">
-                                نظام متكامل لإدارة متاجر البقالة، جرى تنفيذه من البداية إلى النهاية، من تحليل المتطلبات حتى النشر.
+                                نظام متكامل لإدارة متاجر البقالة، جرى تنفيذه من البداية إلى النهاية، من تحليل المتطلبات
+                                حتى النشر.
                             </p>
                         </article>
                     </div>
