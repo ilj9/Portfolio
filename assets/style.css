@@ -668,111 +668,667 @@ textarea:focus-visible {
   transform: rotate(45deg);
 }
 
-/* Visual 1: shapes + word */
+/* ==========================================================================
+   PROJECT VISUALS: 6 UNIQUE, NON-REPEATED DESIGNS
+   ========================================================================== */
+
+/* --------------------------------------------------------------------------
+   VISUAL 1: LifeOS (Large Card) — Modular Productivity Dashboard
+   -------------------------------------------------------------------------- */
 .visual-one {
-  background: #c4d8e8;
+  background: linear-gradient(150deg, #cbe0f0 0%, #b3cde3 100%);
+  position: relative;
+  overflow: hidden;
 }
-.visual-one::after {
-  content: "";
+.v1-grid {
   position: absolute;
   inset: 0;
-  background: linear-gradient(135deg, transparent 40%, rgba(18, 52, 78, 0.08));
+  opacity: 0.35;
+  background-image:
+    linear-gradient(rgba(18, 52, 78, 0.08) 1px, transparent 1px),
+    linear-gradient(90deg, rgba(18, 52, 78, 0.08) 1px, transparent 1px);
+  background-size: 26px 26px;
 }
-.shape-one {
+.v1-card {
   position: absolute;
-  width: 66%;
-  height: 66%;
-  right: 9%;
-  top: 18%;
-  border-radius: 40% 40% 12% 12%;
-  background: var(--navy);
-  transform: rotate(13deg);
+  border-radius: 14px;
+  background: var(--white);
+  box-shadow: 0 10px 30px rgba(18, 52, 78, 0.12);
+  padding: 14px 16px;
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  transition: transform 0.3s ease;
 }
-.shape-two {
-  position: absolute;
-  width: 42%;
-  height: 42%;
-  left: 11%;
-  bottom: 11%;
-  border-radius: 50%;
-  background: var(--bg);
-  mix-blend-mode: screen;
-}
-.visual-word {
-  position: absolute;
+.v1-card-a {
+  width: 58%;
+  top: 14%;
+  inset-inline-start: 8%;
+  transform: rotate(-3deg);
   z-index: 2;
-  inset-inline-start: 11%;
-  bottom: 15%;
-  color: var(--powder);
-  font-size: clamp(50px, 8vw, 100px);
-  font-weight: 800;
-  letter-spacing: -0.1em;
 }
-.visual-word span {
+.v1-card-b {
+  width: 54%;
+  top: 40%;
+  inset-inline-end: 8%;
+  transform: rotate(2.5deg);
+  background: var(--navy);
+  color: var(--powder);
+  z-index: 3;
+}
+.v1-card-c {
+  width: 50%;
+  bottom: 12%;
+  inset-inline-start: 18%;
+  transform: rotate(-1deg);
+  z-index: 1;
+}
+.v1-card-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+.v1-dot {
+  width: 6px;
+  height: 6px;
+  border-radius: 50%;
+  background: #22c55e;
+}
+.v1-pill-text {
+  font-size: 8px;
+  font-weight: 800;
+  letter-spacing: 0.12em;
+  color: var(--muted);
+}
+.v1-card-b .v1-pill-text {
+  color: var(--powder);
+  opacity: 0.7;
+}
+.v1-line {
+  height: 4px;
+  border-radius: 2px;
+  background: rgba(18, 52, 78, 0.12);
+  width: 80%;
+}
+.v1-line.short { width: 50%; }
+.v1-line.med { width: 65%; }
+.v1-line.accent { background: var(--accent); }
+.v1-card-b .v1-line {
+  background: rgba(214, 229, 242, 0.2);
+}
+.v1-badge {
+  font-size: 8px;
+  font-weight: 800;
+  letter-spacing: 0.12em;
   color: var(--accent-soft);
 }
+.v1-stat {
+  font-size: 9px;
+  font-weight: 800;
+  color: var(--powder);
+}
+.v1-progress {
+  width: 100%;
+  height: 5px;
+  border-radius: 3px;
+  background: rgba(214, 229, 242, 0.2);
+  overflow: hidden;
+  margin-top: 4px;
+}
+.v1-progress-bar {
+  height: 100%;
+  width: 75%;
+  background: var(--accent-soft);
+  border-radius: 3px;
+}
+.v1-tag {
+  align-self: flex-start;
+  padding: 3px 8px;
+  border-radius: 6px;
+  background: var(--surface);
+  color: var(--navy);
+  font-size: 8px;
+  font-weight: 800;
+  letter-spacing: 0.08em;
+}
+.v1-watermark {
+  position: absolute;
+  bottom: 8%;
+  inset-inline-end: 8%;
+  font-family: monospace;
+  font-size: 64px;
+  font-weight: 700;
+  color: var(--navy);
+  opacity: 0.08;
+  line-height: 1;
+  pointer-events: none;
+}
 
-/* Visual 2: grid lines + pill */
+/* --------------------------------------------------------------------------
+   VISUAL 2: 21c-skills.tech — Modern LMS Learning Pathway
+   -------------------------------------------------------------------------- */
 .visual-two {
   background: var(--navy-deep);
+  position: relative;
+  overflow: hidden;
 }
 .visual-two .visual-label {
   color: rgba(214, 229, 242, 0.55);
 }
-.visual-grid-lines {
+.v2-dots {
   position: absolute;
   inset: 0;
-  opacity: 0.55;
+  opacity: 0.35;
+  background-image: radial-gradient(rgba(214, 229, 242, 0.3) 1.5px, transparent 1.5px);
+  background-size: 22px 22px;
+}
+.v2-card {
+  position: absolute;
+  inset: 18% 12%;
+  border-radius: 18px;
+  background: rgba(255, 255, 255, 0.07);
+  backdrop-filter: blur(8px);
+  border: 1px solid rgba(214, 229, 242, 0.16);
+  padding: 18px 20px;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  box-shadow: 0 16px 36px rgba(0, 0, 0, 0.2);
+}
+.v2-top {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+.v2-badge {
+  font-size: 9px;
+  font-weight: 800;
+  letter-spacing: 0.14em;
+  color: var(--accent-soft);
+}
+.v2-status {
+  padding: 3px 9px;
+  border-radius: 999px;
+  background: rgba(214, 229, 242, 0.14);
+  color: var(--powder);
+  font-size: 8px;
+  font-weight: 800;
+  letter-spacing: 0.1em;
+}
+.v2-path {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+  margin: 10px 0;
+}
+.v2-node {
+  width: 32px;
+  height: 32px;
+  border-radius: 50%;
+  display: grid;
+  place-items: center;
+  font-size: 11px;
+  font-weight: 800;
+  background: rgba(214, 229, 242, 0.1);
+  color: var(--powder);
+  border: 1px solid rgba(214, 229, 242, 0.2);
+}
+.v2-node.done {
+  background: var(--powder);
+  color: var(--navy);
+  border-color: var(--powder);
+}
+.v2-node.active {
+  background: var(--accent);
+  color: var(--white);
+  border-color: var(--accent-soft);
+  box-shadow: 0 0 14px rgba(111, 148, 175, 0.5);
+}
+.v2-line-step {
+  flex: 1;
+  height: 2px;
+  background: rgba(214, 229, 242, 0.2);
+  border-radius: 1px;
+}
+.v2-line-step.active {
+  background: var(--powder);
+}
+.v2-bar-wrap {
+  width: 100%;
+  height: 6px;
+  border-radius: 999px;
+  background: rgba(214, 229, 242, 0.15);
+  overflow: hidden;
+}
+.v2-bar {
+  height: 100%;
+  background: linear-gradient(90deg, var(--accent) 0%, var(--powder) 100%);
+  border-radius: 999px;
+}
+.v2-footer {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+.v2-footer-text {
+  font-size: 8px;
+  font-weight: 800;
+  letter-spacing: 0.14em;
+  color: rgba(214, 229, 242, 0.6);
+}
+.v2-footer-pct {
+  font-size: 11px;
+  font-weight: 800;
+  color: var(--powder);
+}
+
+/* --------------------------------------------------------------------------
+   VISUAL 3: Bhr-Athka — Architectural Community Emblem
+   -------------------------------------------------------------------------- */
+.visual-three {
+  background: #e1edf5;
+  position: relative;
+  overflow: hidden;
+}
+.v3-grid-lines {
+  position: absolute;
+  inset: 0;
+  opacity: 0.45;
+  background-image:
+    linear-gradient(rgba(18, 52, 78, 0.07) 1px, transparent 1px),
+    linear-gradient(90deg, rgba(18, 52, 78, 0.07) 1px, transparent 1px);
+  background-size: 32px 32px;
+}
+.v3-emblem {
+  position: absolute;
+  bottom: 0;
+  left: 50%;
+  transform: translateX(-50%);
+  width: 220px;
+  height: 190px;
+  display: flex;
+  justify-content: center;
+}
+.v3-star {
+  position: absolute;
+  top: -14px;
+  color: var(--accent);
+  font-size: 20px;
+  z-index: 4;
+}
+.v3-arch {
+  position: absolute;
+  bottom: 0;
+  border-radius: 120px 120px 0 0;
+  border-bottom: none;
+}
+.v3-arch-outer {
+  width: 200px;
+  height: 165px;
+  border: 1.5px dashed rgba(18, 52, 78, 0.25);
+}
+.v3-arch-mid {
+  width: 146px;
+  height: 130px;
+  border: 2px solid rgba(18, 52, 78, 0.45);
+}
+.v3-arch-inner {
+  width: 92px;
+  height: 95px;
+  background: var(--navy);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  box-shadow: 0 10px 24px rgba(18, 52, 78, 0.18);
+}
+.v3-inner-text {
+  color: var(--powder);
+  font-size: 14px;
+  font-weight: 800;
+  letter-spacing: 0.18em;
+  margin-top: 14px;
+}
+.v3-caption {
+  position: absolute;
+  top: 22px;
+  inset-inline-end: 24px;
+  font-size: 8px;
+  font-weight: 800;
+  letter-spacing: 0.14em;
+  color: var(--muted);
+}
+
+/* --------------------------------------------------------------------------
+   VISUAL 4: Legacy System — Financial Accounting Ledger Logic
+   -------------------------------------------------------------------------- */
+.visual-four {
+  background: #142838;
+  position: relative;
+  overflow: hidden;
+}
+.visual-four .visual-label {
+  color: rgba(214, 229, 242, 0.55);
+}
+.v4-matrix {
+  position: absolute;
+  inset: 0;
+  opacity: 0.25;
   background-image:
     linear-gradient(rgba(214, 229, 242, 0.12) 1px, transparent 1px),
     linear-gradient(90deg, rgba(214, 229, 242, 0.12) 1px, transparent 1px);
-  background-size: 34px 34px;
-  transform: perspective(400px) rotateX(18deg) scale(1.2);
+  background-size: 28px 28px;
 }
-.visual-pill {
+.v4-console {
   position: absolute;
-  inset: 0;
-  margin: auto;
-  width: 145px;
-  height: 145px;
-  display: grid;
-  place-items: center;
-  border-radius: 42px;
-  background: var(--powder);
-  color: var(--navy);
-  font-size: 54px;
+  inset: 18% 10%;
+  border-radius: 16px;
+  background: rgba(18, 52, 78, 0.6);
+  backdrop-filter: blur(6px);
+  border: 1px solid rgba(214, 229, 242, 0.16);
+  padding: 16px 18px;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  box-shadow: 0 14px 32px rgba(0, 0, 0, 0.25);
+}
+.v4-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding-bottom: 8px;
+  border-bottom: 1px solid rgba(214, 229, 242, 0.1);
+}
+.v4-tag {
+  font-size: 9px;
   font-weight: 800;
-  letter-spacing: -0.1em;
-  padding-inline-end: 8px;
-  transform: rotate(-12deg);
-  box-shadow: 15px 18px 0 rgba(0, 0, 0, 0.1);
+  letter-spacing: 0.14em;
+  color: var(--accent-soft);
+}
+.v4-status-badge {
+  padding: 2px 8px;
+  border-radius: 6px;
+  background: rgba(74, 222, 128, 0.15);
+  color: #4ade80;
+  font-size: 8px;
+  font-weight: 800;
+  letter-spacing: 0.1em;
+}
+.v4-rows {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+.v4-row {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  font-family: monospace;
+  font-size: 10px;
+}
+.v4-dot {
+  width: 6px;
+  height: 6px;
+  border-radius: 50%;
+  flex-shrink: 0;
+}
+.v4-dot.green { background: #4ade80; }
+.v4-dot.blue { background: var(--accent-soft); }
+.v4-code {
+  color: var(--powder);
+  letter-spacing: 0.04em;
+  font-size: 9px;
+}
+.v4-bar {
+  flex: 1;
+  height: 2px;
+  background: rgba(214, 229, 242, 0.12);
+}
+.v4-bar.short { width: 30%; flex: none; }
+.v4-val {
+  color: var(--accent-soft);
+  font-weight: 600;
+  font-size: 10px;
+}
+.v4-row.verified {
+  padding-top: 6px;
+  border-top: 1px dashed rgba(214, 229, 242, 0.12);
+}
+.v4-check {
+  color: #4ade80;
+  font-weight: 800;
+}
+.v4-row.verified .v4-code {
+  color: var(--powder);
+  font-weight: 700;
+}
+.v4-row.verified .v4-val {
+  color: #4ade80;
 }
 
-/* Visual 3: rings */
-.visual-three {
-  background: #e3edf4;
+/* --------------------------------------------------------------------------
+   VISUAL 5: Hotel Management — Availability & Booking Scheduler
+   -------------------------------------------------------------------------- */
+.visual-five {
+  background: linear-gradient(160deg, #dce8f2 0%, #c8dae8 100%);
+  position: relative;
+  overflow: hidden;
 }
-.ring {
+.v5-calendar {
   position: absolute;
-  top: 50%;
-  left: 50%;
-  aspect-ratio: 1;
-  border: 2px solid var(--navy);
-  border-radius: 50%;
-  transform: translate(-50%, -50%);
+  inset: 18% 10%;
+  border-radius: 16px;
+  background: var(--white);
+  box-shadow: 0 12px 30px rgba(18, 52, 78, 0.1);
+  padding: 16px;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
 }
-.ring-one {
-  width: 44%;
+.v5-days {
+  display: grid;
+  grid-template-columns: repeat(5, 1fr);
+  text-align: center;
+  font-size: 8px;
+  font-weight: 800;
+  letter-spacing: 0.12em;
+  color: var(--muted);
+  padding-bottom: 8px;
+  border-bottom: 1px solid rgba(18, 52, 78, 0.08);
+}
+.v5-tracks {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+.v5-track {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+.v5-room-label {
+  width: 58px;
+  font-size: 8px;
+  font-weight: 800;
+  letter-spacing: 0.06em;
+  color: var(--navy);
+  flex-shrink: 0;
+}
+.v5-booking-slot {
+  flex: 1;
+  height: 20px;
+  border-radius: 6px;
+  background: rgba(18, 52, 78, 0.04);
+  position: relative;
+  overflow: hidden;
+}
+.v5-booking {
+  position: absolute;
+  top: 0;
+  bottom: 0;
+  border-radius: 6px;
+  display: flex;
+  align-items: center;
+  padding: 0 8px;
+  font-size: 8px;
+  font-weight: 800;
+  letter-spacing: 0.06em;
+}
+.v5-booking.b1 {
+  left: 0;
+  width: 68%;
   background: var(--navy);
+  color: var(--powder);
 }
-.ring-two {
-  width: 66%;
-  border-color: rgba(18, 52, 78, 0.55);
+.v5-booking.b2 {
+  left: 20%;
+  width: 75%;
+  background: var(--accent);
+  color: var(--white);
 }
-.ring-three {
-  width: 88%;
-  border-color: rgba(18, 52, 78, 0.25);
-  border-style: dashed;
+.v5-booking.b3 {
+  left: 45%;
+  width: 50%;
+  background: var(--navy-deep);
+  color: var(--powder);
+}
+.v5-pill-badge {
+  position: absolute;
+  top: 22px;
+  inset-inline-end: 24px;
+  padding: 3px 9px;
+  border-radius: 999px;
+  background: var(--navy);
+  color: var(--powder);
+  font-size: 8px;
+  font-weight: 800;
+  letter-spacing: 0.12em;
+}
+
+/* --------------------------------------------------------------------------
+   VISUAL 6: Grocery Store (Wide Card) — Full-Stack Console & Telemetry
+   -------------------------------------------------------------------------- */
+.visual-six {
+  background: #0f1d29;
+  position: relative;
+  overflow: hidden;
+}
+.visual-six .visual-label {
+  color: rgba(214, 229, 242, 0.55);
+}
+.v6-container {
+  position: absolute;
+  inset: 16% 8%;
+  display: grid;
+  grid-template-columns: 1.35fr 1fr;
+  gap: 20px;
+  align-items: stretch;
+}
+.v6-term {
+  border-radius: 14px;
+  background: rgba(18, 52, 78, 0.45);
+  border: 1px solid rgba(214, 229, 242, 0.12);
+  display: flex;
+  flex-direction: column;
+  overflow: hidden;
+  box-shadow: 0 10px 28px rgba(0, 0, 0, 0.3);
+}
+.v6-term-bar {
+  height: 28px;
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  padding: 0 12px;
+  background: rgba(214, 229, 242, 0.06);
+  border-bottom: 1px solid rgba(214, 229, 242, 0.08);
+}
+.v6-dot {
+  width: 7px;
+  height: 7px;
+  border-radius: 50%;
+}
+.v6-dot.r { background: #ef4444; }
+.v6-dot.y { background: #f59e0b; }
+.v6-dot.g { background: #10b981; }
+.v6-term-title {
+  margin-left: 8px;
+  font-family: monospace;
+  font-size: 9px;
+  color: rgba(214, 229, 242, 0.5);
+}
+.v6-term-body {
+  padding: 12px 14px;
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+  font-family: monospace;
+  font-size: 10px;
+  color: var(--powder);
+}
+.v6-prompt {
+  color: var(--accent-soft);
+  font-weight: 700;
+}
+.v6-ok {
+  color: #10b981;
+  font-weight: 700;
+  margin-right: 4px;
+}
+.v6-metrics {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 12px;
+}
+.v6-metric-card {
+  border-radius: 14px;
+  background: rgba(214, 229, 242, 0.06);
+  border: 1px solid rgba(214, 229, 242, 0.1);
+  padding: 14px 16px;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+}
+.v6-m-label {
+  font-size: 8px;
+  font-weight: 800;
+  letter-spacing: 0.14em;
+  color: var(--accent-soft);
+}
+.v6-m-val {
+  font-size: 22px;
+  font-weight: 800;
+  letter-spacing: -0.04em;
+  color: var(--white);
+  line-height: 1.1;
+  margin: 6px 0;
+}
+.v6-m-bar {
+  width: 100%;
+  height: 4px;
+  border-radius: 2px;
+  background: rgba(214, 229, 242, 0.15);
+  overflow: hidden;
+}
+.v6-m-fill {
+  height: 100%;
+  background: #10b981;
+  border-radius: 2px;
+}
+.v6-m-sub {
+  font-size: 8px;
+  font-weight: 800;
+  letter-spacing: 0.1em;
+  color: #4ade80;
+}
+
+@media (max-width: 900px) {
+  .v6-container {
+    grid-template-columns: 1fr;
+    gap: 10px;
+  }
+  .v6-metrics {
+    display: none;
+  }
 }
 
 /* Project text */
@@ -1032,9 +1588,7 @@ html[dir="rtl"] .accent {
   font-style: normal;
   font-weight: 700;
 }
-html[dir="rtl"] .visual-word {
-  letter-spacing: -0.08em;
-}
+/* old .visual-word RTL removed */
 /* The cube and its labels stay left-to-right */
 html[dir="rtl"] .hero-art {
   direction: ltr;
@@ -1231,9 +1785,7 @@ html[dir="rtl"] .hero-art {
   .project-wide .project-visual {
     aspect-ratio: 1.2;
   }
-  .visual-word {
-    font-size: 80px;
-  }
+  /* old .visual-word removed — no longer needed */
 
   /* Approach */
   .approach-section {
@@ -1291,3 +1843,4 @@ html[dir="rtl"] .hero-art {
     width: 100%;
   }
 }
+

@@ -339,9 +339,28 @@
                             x-intersect.once="$el.classList.add('is-visible')">
                             <a class="project-visual visual-one" href="#work" aria-label="LifeOS project">
                                 <div class="visual-label">PROJECT / 01</div>
-                                <div class="visual-shape shape-one"></div>
-                                <div class="visual-shape shape-two"></div>
-                                <div class="visual-word">OS<span>+</span></div>
+                                <div class="v1-grid"></div>
+                                <div class="v1-card v1-card-a">
+                                    <div class="v1-card-header">
+                                        <span class="v1-dot"></span>
+                                        <span class="v1-pill-text">TASKS</span>
+                                    </div>
+                                    <div class="v1-line"></div>
+                                    <div class="v1-line short"></div>
+                                </div>
+                                <div class="v1-card v1-card-b">
+                                    <div class="v1-card-header">
+                                        <span class="v1-badge">TODAY</span>
+                                        <span class="v1-stat">4 DONE</span>
+                                    </div>
+                                    <div class="v1-progress"><div class="v1-progress-bar"></div></div>
+                                </div>
+                                <div class="v1-card v1-card-c">
+                                    <div class="v1-line"></div>
+                                    <div class="v1-line med"></div>
+                                    <span class="v1-tag">LifeOS</span>
+                                </div>
+                                <div class="v1-watermark">{&thinsp;OS&thinsp;}</div>
                                 <span class="visual-open">↗</span>
                             </a>
                             <div class="project-info">
@@ -361,8 +380,27 @@
                         <article class="project-card reveal" x-data x-intersect.once="$el.classList.add('is-visible')">
                             <a class="project-visual visual-two" href="#work" aria-label="21c-skills.tech project">
                                 <div class="visual-label">PROJECT / 02</div>
-                                <div class="visual-grid-lines"></div>
-                                <div class="visual-pill">21c</div>
+                                <div class="v2-dots"></div>
+                                <div class="v2-card">
+                                    <div class="v2-top">
+                                        <span class="v2-badge">LMS COURSE</span>
+                                        <span class="v2-status">MODULE 03</span>
+                                    </div>
+                                    <div class="v2-path">
+                                        <div class="v2-node done"><span>✓</span></div>
+                                        <div class="v2-line-step active"></div>
+                                        <div class="v2-node active"><span>02</span></div>
+                                        <div class="v2-line-step"></div>
+                                        <div class="v2-node"><span>03</span></div>
+                                    </div>
+                                    <div class="v2-bar-wrap">
+                                        <div class="v2-bar" style="width: 72%;"></div>
+                                    </div>
+                                    <div class="v2-footer">
+                                        <span class="v2-footer-text">PROGRESS</span>
+                                        <span class="v2-footer-pct">72%</span>
+                                    </div>
+                                </div>
                                 <span class="visual-open">↗</span>
                             </a>
                             <div class="project-info">
@@ -382,9 +420,16 @@
                         <article class="project-card reveal" x-data x-intersect.once="$el.classList.add('is-visible')">
                             <a class="project-visual visual-three" href="#work" aria-label="Bhr-Athka project">
                                 <div class="visual-label">PROJECT / 03</div>
-                                <div class="visual-ring ring ring-one"></div>
-                                <div class="visual-ring ring ring-two"></div>
-                                <div class="visual-ring ring ring-three"></div>
+                                <div class="v3-grid-lines"></div>
+                                <div class="v3-emblem">
+                                    <span class="v3-star">✳</span>
+                                    <div class="v3-arch v3-arch-outer"></div>
+                                    <div class="v3-arch v3-arch-mid"></div>
+                                    <div class="v3-arch v3-arch-inner">
+                                        <span class="v3-inner-text">BHR</span>
+                                    </div>
+                                </div>
+                                <div class="v3-caption">COMMUNITY PORTAL</div>
                                 <span class="visual-open">↗</span>
                             </a>
                             <div class="project-info">
@@ -401,11 +446,35 @@
 
                         <!-- Project 4 -->
                         <article class="project-card reveal" x-data x-intersect.once="$el.classList.add('is-visible')">
-                            <a class="project-visual visual-two" href="#work"
+                            <a class="project-visual visual-four" href="#work"
                                 aria-label="Legacy System Maintenance project">
                                 <div class="visual-label">PROJECT / 04</div>
-                                <div class="visual-grid-lines"></div>
-                                <div class="visual-pill">LS</div>
+                                <div class="v4-matrix"></div>
+                                <div class="v4-console">
+                                    <div class="v4-header">
+                                        <span class="v4-tag">FINANCIAL LOGIC</span>
+                                        <span class="v4-status-badge">AUDITED</span>
+                                    </div>
+                                    <div class="v4-rows">
+                                        <div class="v4-row">
+                                            <span class="v4-dot green"></span>
+                                            <span class="v4-code">0x4F8·DEBIT</span>
+                                            <span class="v4-bar"></span>
+                                            <span class="v4-val">+2,480.00</span>
+                                        </div>
+                                        <div class="v4-row">
+                                            <span class="v4-dot blue"></span>
+                                            <span class="v4-code">0x4F9·CREDIT</span>
+                                            <span class="v4-bar short"></span>
+                                            <span class="v4-val">-1,120.00</span>
+                                        </div>
+                                        <div class="v4-row verified">
+                                            <span class="v4-check">✓</span>
+                                            <span class="v4-code">LEDGER BALANCED</span>
+                                            <span class="v4-val">0.00 DIFF</span>
+                                        </div>
+                                    </div>
+                                </div>
                                 <span class="visual-open">↗</span>
                             </a>
                             <div class="project-info">
@@ -423,12 +492,35 @@
 
                         <!-- Project 5 -->
                         <article class="project-card reveal" x-data x-intersect.once="$el.classList.add('is-visible')">
-                            <a class="project-visual visual-three" href="#work"
+                            <a class="project-visual visual-five" href="#work"
                                 aria-label="Hotel Management System project">
                                 <div class="visual-label">PROJECT / 05</div>
-                                <div class="visual-ring ring ring-one"></div>
-                                <div class="visual-ring ring ring-two"></div>
-                                <div class="visual-ring ring ring-three"></div>
+                                <div class="v5-calendar">
+                                    <div class="v5-days">
+                                        <span>MON</span><span>TUE</span><span>WED</span><span>THU</span><span>FRI</span>
+                                    </div>
+                                    <div class="v5-tracks">
+                                        <div class="v5-track">
+                                            <span class="v5-room-label">ROOM 101</span>
+                                            <div class="v5-booking-slot">
+                                                <div class="v5-booking b1">BOOKED</div>
+                                            </div>
+                                        </div>
+                                        <div class="v5-track">
+                                            <span class="v5-room-label">SUITE 204</span>
+                                            <div class="v5-booking-slot">
+                                                <div class="v5-booking b2">CONFIRMED</div>
+                                            </div>
+                                        </div>
+                                        <div class="v5-track">
+                                            <span class="v5-room-label">VILLA 02</span>
+                                            <div class="v5-booking-slot">
+                                                <div class="v5-booking b3">RESERVED</div>
+                                            </div>
+                                        </div>
+                                    </div>
+                                </div>
+                                <div class="v5-pill-badge">AVAILABILITY</div>
                                 <span class="visual-open">↗</span>
                             </a>
                             <div class="project-info">
@@ -447,12 +539,36 @@
                         <!-- Project 6 -->
                         <article class="project-card project-wide reveal" x-data
                             x-intersect.once="$el.classList.add('is-visible')">
-                            <a class="project-visual visual-one" href="#work"
+                            <a class="project-visual visual-six" href="#work"
                                 aria-label="Grocery Store Management System project">
                                 <div class="visual-label">PROJECT / 06</div>
-                                <div class="visual-shape shape-one"></div>
-                                <div class="visual-shape shape-two"></div>
-                                <div class="visual-word">GS<span>+</span></div>
+                                <div class="v6-container">
+                                    <div class="v6-term">
+                                        <div class="v6-term-bar">
+                                            <span class="v6-dot r"></span>
+                                            <span class="v6-dot y"></span>
+                                            <span class="v6-dot g"></span>
+                                            <span class="v6-term-title">inventory@pos-cluster</span>
+                                        </div>
+                                        <div class="v6-term-body">
+                                            <p><span class="v6-prompt">$</span> fullstack --pipeline=deploy</p>
+                                            <p><span class="v6-ok">✔</span> Inventory sync: 14,800 SKUs live</p>
+                                            <p><span class="v6-ok">✔</span> POS &amp; Order Gateway connected</p>
+                                        </div>
+                                    </div>
+                                    <div class="v6-metrics">
+                                        <div class="v6-metric-card">
+                                            <span class="v6-m-label">ACTIVE INVENTORY</span>
+                                            <span class="v6-m-val">99.8%</span>
+                                            <div class="v6-m-bar"><div class="v6-m-fill" style="width: 88%;"></div></div>
+                                        </div>
+                                        <div class="v6-metric-card">
+                                            <span class="v6-m-label">ORDERS / REALTIME</span>
+                                            <span class="v6-m-val">+1,240</span>
+                                            <span class="v6-m-sub">SYNC ACTIVE</span>
+                                        </div>
+                                    </div>
+                                </div>
                                 <span class="visual-open">↗</span>
                             </a>
                             <div class="project-info">
