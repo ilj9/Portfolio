@@ -1,14 +1,17 @@
 <!DOCTYPE html>
 <html lang="en" dir="ltr">
+
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Abdulmalik Ali | Portfolio</title>
 
     <!-- Meta Tags -->
-    <meta name="description" content="Full-Stack Web Developer specializing in Laravel, Node.js, Vue, and React. Building reliable, scalable web applications for businesses and EdTech platforms.">
+    <meta name="description"
+        content="Full-Stack Web Developer specializing in Laravel, Node.js, Vue, and React. Building reliable, scalable web applications for businesses and EdTech platforms.">
     <meta name="author" content="Abdulmalik Ali">
-    <meta name="keywords" content="Abdulmalik Ali, Full-Stack Web Developer, Laravel, Node.js, NestJS, Express.js, Vue.js, React, TypeScript, PHP, PostgreSQL, WordPress Development, EdTech, GCC">
+    <meta name="keywords"
+        content="Abdulmalik Ali, Full-Stack Web Developer, Laravel, Node.js, NestJS, Express.js, Vue.js, React, TypeScript, PHP, PostgreSQL, WordPress Development, EdTech, GCC">
     <meta name="robots" content="index, follow, max-image-preview:large">
     <link rel="canonical" href="https://ilj9.github.io/portfolio">
 
@@ -21,7 +24,8 @@
     <meta property="og:locale" content="en_US">
     <meta property="og:site_name" content="Abdulmalik Ali | Portfolio">
     <meta property="og:title" content="Abdulmalik Ali | Full-Stack Web Developer">
-    <meta property="og:description" content="Reliable, scalable web applications built across the full Software Development Lifecycle, from requirements to deployment and maintenance.">
+    <meta property="og:description"
+        content="Reliable, scalable web applications built across the full Software Development Lifecycle, from requirements to deployment and maintenance.">
     <meta property="og:url" content="https://ilj9.github.io/portfolio">
     <meta property="og:image" content="https://ilj9.github.io/portfolio/assets/images/og-image.webp">
     <meta property="og:image:width" content="1200">
@@ -31,16 +35,19 @@
     <!-- Twitter / X -->
     <meta name="twitter:card" content="summary_large_image">
     <meta name="twitter:title" content="Abdulmalik Ali | Full-Stack Web Developer">
-    <meta name="twitter:description" content="Reliable, scalable web applications built across the full Software Development Lifecycle.">
+    <meta name="twitter:description"
+        content="Reliable, scalable web applications built across the full Software Development Lifecycle.">
     <meta name="twitter:image" content="https://ilj9.github.io/portfolio/assets/images/og-image.webp">
     <meta name="twitter:image:alt" content="Abdulmalik Ali, Full-Stack Web Developer">
 
+    <!-- Structured data -->
     <script type="application/ld+json">
         {
             "@context": "https://schema.org",
             "@type": "Person",
             "name": "Abdulmalik Ali",
             "jobTitle": "Full-Stack Web Developer",
+            "email": "im.abdulmalik.a@outlook.com",
             "description": "Full-Stack Web Developer with experience in the EdTech industry across the GCC, building reliable web applications that streamline business processes.",
             "url": "https://ilj9.github.io/portfolio",
             "image": "https://ilj9.github.io/portfolio/assets/images/og-image.webp",
@@ -50,11 +57,10 @@
                 "WordPress Development", "Docker", "Git"
             ],
             "sameAs": [
-                "https://github.com/ilj9",
+                "https://github.com/ilj9"
             ]
         }
-    </script>   
-
+    </script>
 
     <!-- Favicon -->
     <link rel="apple-touch-icon" sizes="180x180" href="assets/favicon/apple-touch-icon.png">
@@ -65,15 +71,517 @@
     <!-- Fonts -->
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans+Arabic:wght@100;200;300;400;500;600;700&family=Manrope:wght@200..800&display=swap" rel="stylesheet">
+    <link
+        href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans+Arabic:wght@100;200;300;400;500;600;700&family=Manrope:wght@200..800&display=swap"
+        rel="stylesheet">
 
     <!-- Stylesheet -->
-    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="assets/style.css">
 
-    <!-- Alpine.js -->
+    <!-- Alpine.js (the Intersect plugin must load before the core) -->
+    <script defer src="https://cdn.jsdelivr.net/npm/@alpinejs/intersect@3.17.5/dist/cdn.min.js"></script>
     <script defer src="https://cdn.jsdelivr.net/npm/alpinejs@3.17.5/dist/cdn.min.js"></script>
 </head>
+
 <body>
-    
+    <div class="page-shell">
+
+        <!-- HEADER -->
+        <header class="site-header" x-data="{ open: false }" @keydown.escape.window="open = false">
+            <a class="brand" href="#home" aria-label="Abdulmalik Ali Home">
+                <img class="brand-logo" width="42" src="assets/images/logos/Logo inverted.png"
+                    alt="Abdulmalik Ali Logo">
+            </a>
+
+            <!-- Mobile menu toggle -->
+            <button class="menu-toggle" type="button" aria-label="Toggle navigation" aria-controls="primary-nav"
+                :aria-expanded="open" @click="open = !open">
+                <span></span>
+                <span></span>
+            </button>
+
+            <!-- Main navigation -->
+            <nav class="primary-nav" id="primary-nav" aria-label="Main navigation" :class="{ 'is-open': open }"
+                @click="open = false">
+                <a href="#about">About</a>
+                <a href="#skills">Skills</a>
+                <a href="#work">Selected work</a>
+                <a href="#approach">Approach</a>
+                <a href="#contact">Contact</a>
+                <a href="index.html" class="language-toggle" aria-label="Switch language">العربية</a>
+            </nav>
+        </header>
+
+        <main>
+            <!-- HOME -->
+            <section class="hero section-wrap" id="home">
+                <div class="hero-copy reveal" x-data x-intersect.once="$el.classList.add('is-visible')">
+                    <p class="eyebrow">
+                        <!-- TODO: خل فيها انميشن النبض -->
+                        <span class="eyebrow-dot"></span><span>PORTFOLIO · 2026</span>
+                    </p>
+                    <h1>
+                        Reliable apps,<br />built <em class="accent">end to end.</em>
+                    </h1>
+                    <p class="hero-intro">
+                        I’m Abdulmalik Ali, a Full-Stack Web Developer building reliable, scalable web
+                        applications that streamline how businesses work.
+                    </p>
+                    <div class="hero-actions">
+                        <a class="button button-primary" href="#work">
+                            <span>Explore my work</span>
+                            <span class="button-arrow" aria-hidden="true">↗</span>
+                        </a>
+                        <a class="text-link" href="#about">A little about me</a>
+                    </div>
+                    <div class="hero-meta">
+                        <span>FULL-STACK WEB DEVELOPER</span>
+                        <span class="meta-line"></span>
+                        <span>JEDDAH · SAUDI ARABIA</span>
+                    </div>
+                </div>
+
+                <!-- Drag the cube to rotate it; the caption shows the live angles -->
+                <div class="hero-art reveal" aria-hidden="true"
+                    x-data="{ rx: -18, ry: 28, dragging: false, lastX: 0, lastY: 0 }"
+                    x-intersect.once="$el.classList.add('is-visible')" :class="{ 'is-dragging': dragging }"
+                    @pointerdown="dragging = true; lastX = $event.clientX; lastY = $event.clientY; $el.setPointerCapture($event.pointerId)"
+                    @pointermove="if (dragging) { ry += ($event.clientX - lastX) * 0.5; rx -= ($event.clientY - lastY) * 0.5; lastX = $event.clientX; lastY = $event.clientY }"
+                    @pointerup="dragging = false" @pointercancel="dragging = false">
+                    <div class="art-orbit orbit-one"></div>
+                    <div class="art-orbit orbit-two"></div>
+                    <div class="art-grid"></div>
+                    <div class="cube-scene">
+                        <div class="cube" :style="`transform: rotateX(${rx}deg) rotateY(${ry}deg)`">
+                            <div class="cube-face face-1"><small>BACKEND</small><b>Laravel</b></div>
+                            <div class="cube-face face-2"><small>BACKEND</small><b>Node.js</b></div>
+                            <div class="cube-face face-3"><small>FRONTEND</small><b>Vue.js</b></div>
+                            <div class="cube-face face-4"><small>FRONTEND</small><b>React</b></div>
+                            <div class="cube-face face-5"><small>LANGUAGE</small><b>PHP</b></div>
+                            <div class="cube-face face-6"><small>DATABASE</small><b>SQL</b></div>
+                        </div>
+                    </div>
+                    <span class="art-caption caption-top">DRAG TO ROTATE</span>
+                    <span class="art-caption caption-bottom"
+                        x-text="`X ${Math.round(rx % 360)}° · Y ${Math.round(ry % 360)}°`">X -18° · Y 28°</span>
+                </div>
+            </section>
+
+            <!-- INTRO STRIP -->
+            <section class="intro-strip" aria-label="Brand statement">
+                <div class="strip-inner">
+                    <span class="strip-star">✳</span>
+                    <p>From requirements to deployment, and beyond.</p>
+                    <span class="strip-star">✳</span>
+                </div>
+            </section>
+
+            <!-- ABOUT -->
+            <section class="content-section section-wrap" id="about">
+                <div class="section-heading reveal" x-data x-intersect.once="$el.classList.add('is-visible')">
+                    <p class="section-kicker">
+                        01 / <span>ABOUT</span>
+                    </p>
+                    <h2>
+                        Code is only<br />part of the <em class="accent">job.</em>
+                    </h2>
+                </div>
+                <div class="about-content reveal" x-data x-intersect.once="$el.classList.add('is-visible')">
+                    <p class="about-lead">
+                        I’m a Full-Stack Web Developer with experience building reliable web applications that help
+                        businesses streamline processes and automate their workflows.
+                    </p>
+                    <p class="body-copy">
+                        Having worked in the EdTech industry across the GCC, I understand the challenges and needs of
+                        educational platforms and the broader business landscape.
+                    </p>
+                    <p class="body-copy">
+                        My work goes beyond writing code. I take ownership of the entire Software Development
+                        Lifecycle (SDLC), from understanding requirements and designing solutions to development,
+                        testing, deployment, and ongoing maintenance, delivering robust, scalable, and maintainable
+                        applications.
+                    </p>
+                    <p class="body-copy">
+                        I also leverage AI tools to accelerate development and improve productivity, while maintaining
+                        a strong focus on code quality through careful review, testing, and refinement.
+                    </p>
+                    <a class="underlined-link" href="#contact"><span>Let’s connect</span><span
+                            aria-hidden="true">↗</span></a>
+                </div>
+            </section>
+
+            <!-- SKILLS -->
+            <section class="content-section skills-section section-wrap" id="skills">
+                <div class="section-heading reveal" x-data x-intersect.once="$el.classList.add('is-visible')">
+                    <p class="section-kicker">
+                        02 / <span>SKILLS</span>
+                    </p>
+                    <h2>
+                        Comfortable<br />across the <em class="accent">stack.</em>
+                    </h2>
+                    <p class="skills-intro">
+                        I’m comfortable working across different environments and technologies, with a particular
+                        focus on PHP and Node.js ecosystems.
+                    </p>
+                </div>
+
+                <div class="skills-layout">
+                    <!-- Technical skills -->
+                    <div class="reveal" x-data x-intersect.once="$el.classList.add('is-visible')">
+                        <h3 class="skills-title">TECHNICAL SKILLS</h3>
+                        <div class="skill-row">
+                            <h4>Backend</h4>
+                            <ul class="tags">
+                                <li>Laravel</li>
+                                <li>Node.js</li>
+                                <li>Express.js</li>
+                                <li>NestJS</li>
+                            </ul>
+                        </div>
+                        <div class="skill-row">
+                            <h4>Frontend</h4>
+                            <ul class="tags">
+                                <li>Vue.js</li>
+                                <li>React</li>
+                            </ul>
+                        </div>
+                        <div class="skill-row">
+                            <h4>Languages</h4>
+                            <ul class="tags">
+                                <li>PHP</li>
+                                <li>JavaScript</li>
+                                <li>TypeScript</li>
+                            </ul>
+                        </div>
+                        <div class="skill-row">
+                            <h4>Databases</h4>
+                            <ul class="tags">
+                                <li>PostgreSQL</li>
+                                <li>MySQL</li>
+                                <li>SQL</li>
+                            </ul>
+                        </div>
+                        <div class="skill-row">
+                            <h4>CMS</h4>
+                            <ul class="tags">
+                                <li>WordPress (Custom Development)</li>
+                            </ul>
+                        </div>
+                        <div class="skill-row">
+                            <h4>DevOps &amp; Tools</h4>
+                            <ul class="tags">
+                                <li>Docker</li>
+                                <li>Git</li>
+                                <li>GitHub</li>
+                            </ul>
+                        </div>
+                        <div class="skill-row">
+                            <h4>Other</h4>
+                            <ul class="tags">
+                                <li>Microsoft Excel</li>
+                            </ul>
+                        </div>
+                        <p class="skills-note">And much more, depending on the project’s needs.</p>
+                    </div>
+
+                    <!-- Professional skills -->
+                    <div class="reveal" x-data x-intersect.once="$el.classList.add('is-visible')">
+                        <h3 class="skills-title">PROFESSIONAL SKILLS</h3>
+                        <ol class="pro-list">
+                            <li>
+                                <h4>Requirements Analysis</h4>
+                                <p>Translating business needs into clear technical specifications.</p>
+                            </li>
+                            <li>
+                                <h4>Problem-Solving</h4>
+                                <p>Breaking down complex challenges into practical solutions.</p>
+                            </li>
+                            <li>
+                                <h4>Technical Planning</h4>
+                                <p>Designing and scoping work before building.</p>
+                            </li>
+                            <li>
+                                <h4>Communication &amp; Collaboration</h4>
+                                <p>Working effectively with teams.</p>
+                            </li>
+                            <li>
+                                <h4>Continuous Learning</h4>
+                                <p>Staying current with evolving tools and best practices.</p>
+                            </li>
+                        </ol>
+                    </div>
+                </div>
+            </section>
+
+            <!-- SELECTED WORK -->
+            <!-- To finish a project: set the href on .project-visual to the live link,
+                 and add <img src="..." alt="..."> inside it for the screenshot. -->
+            <section class="work-section" id="work">
+                <div class="section-wrap">
+                    <div class="work-heading reveal" x-data x-intersect.once="$el.classList.add('is-visible')">
+                        <div>
+                            <p class="section-kicker">
+                                03 /
+                                <span>SELECTED WORK</span>
+                            </p>
+                            <h2>
+                                Selected<br /><em class="accent">projects.</em>
+                            </h2>
+                        </div>
+                        <p class="work-note">
+                            Web apps, WordPress platforms, and system work, from first requirements to deployment
+                            and maintenance.
+                        </p>
+                    </div>
+
+                    <!-- TODO: Layout was good but there are a huge gap between p-1 and p-4 -->
+                    <div class="project-grid">
+                        <!-- Project 1 -->
+                        <article class="project-card project-large reveal" x-data
+                            x-intersect.once="$el.classList.add('is-visible')">
+                            <a class="project-visual visual-one" href="#work" aria-label="LifeOS project">
+                                <div class="visual-label">PROJECT / 01</div>
+                                <div class="visual-shape shape-one"></div>
+                                <div class="visual-shape shape-two"></div>
+                                <div class="visual-word">OS<span>+</span></div>
+                                <span class="visual-open">↗</span>
+                            </a>
+                            <div class="project-info">
+                                <div>
+                                    <p class="project-type">WEB APP</p>
+                                    <h3>LifeOS</h3>
+                                </div>
+                                <span class="project-index">01</span>
+                            </div>
+                            <p class="project-description">
+                                A web app for managing everyday personal productivity, including tasks, notes,
+                                bookmarks, goals, expenses, appointments, and more.
+                            </p>
+                        </article>
+
+                        <!-- Project 2 -->
+                        <article class="project-card reveal" x-data x-intersect.once="$el.classList.add('is-visible')">
+                            <a class="project-visual visual-two" href="#work" aria-label="21c-skills.tech project">
+                                <div class="visual-label">PROJECT / 02</div>
+                                <div class="visual-grid-lines"></div>
+                                <div class="visual-pill">21c</div>
+                                <span class="visual-open">↗</span>
+                            </a>
+                            <div class="project-info">
+                                <div>
+                                    <p class="project-type">WORDPRESS · LMS</p>
+                                    <h3>21c-skills.tech</h3>
+                                </div>
+                                <span class="project-index">02</span>
+                            </div>
+                            <p class="project-description">
+                                A fully customized WordPress-based learning management system (LMS) with an
+                                integrated community forum.
+                            </p>
+                        </article>
+
+                        <!-- Project 3 -->
+                        <article class="project-card reveal" x-data x-intersect.once="$el.classList.add('is-visible')">
+                            <a class="project-visual visual-three" href="#work" aria-label="Bhr-Athka project">
+                                <div class="visual-label">PROJECT / 03</div>
+                                <div class="visual-ring ring ring-one"></div>
+                                <div class="visual-ring ring ring-two"></div>
+                                <div class="visual-ring ring ring-three"></div>
+                                <span class="visual-open">↗</span>
+                            </a>
+                            <div class="project-info">
+                                <div>
+                                    <p class="project-type">WORDPRESS · WEBSITE</p>
+                                    <h3>Bhr-Athka</h3>
+                                </div>
+                                <span class="project-index">03</span>
+                            </div>
+                            <p class="project-description">
+                                An informational WordPress website for a local community program.
+                            </p>
+                        </article>
+
+                        <!-- Project 4 -->
+                        <article class="project-card reveal" x-data x-intersect.once="$el.classList.add('is-visible')">
+                            <a class="project-visual visual-two" href="#work"
+                                aria-label="Legacy System Maintenance project">
+                                <div class="visual-label">PROJECT / 04</div>
+                                <div class="visual-grid-lines"></div>
+                                <div class="visual-pill">LS</div>
+                                <span class="visual-open">↗</span>
+                            </a>
+                            <div class="project-info">
+                                <div>
+                                    <p class="project-type">MAINTENANCE · FINANCE</p>
+                                    <h3>Legacy System Maintenance</h3>
+                                </div>
+                                <span class="project-index">04</span>
+                            </div>
+                            <p class="project-description">
+                                Diagnosed and resolved software and logic errors in a legacy financial accounting
+                                management system.
+                            </p>
+                        </article>
+
+                        <!-- Project 5 -->
+                        <article class="project-card reveal" x-data x-intersect.once="$el.classList.add('is-visible')">
+                            <a class="project-visual visual-three" href="#work"
+                                aria-label="Hotel Management System project">
+                                <div class="visual-label">PROJECT / 05</div>
+                                <div class="visual-ring ring ring-one"></div>
+                                <div class="visual-ring ring ring-two"></div>
+                                <div class="visual-ring ring ring-three"></div>
+                                <span class="visual-open">↗</span>
+                            </a>
+                            <div class="project-info">
+                                <div>
+                                    <p class="project-type">FEATURE DEVELOPMENT · HOSPITALITY</p>
+                                    <h3>Hotel Management System: Feature Development</h3>
+                                </div>
+                                <span class="project-index">05</span>
+                            </div>
+                            <p class="project-description">
+                                Built a booking and availability feature and integrated it with external services for
+                                a hotel management project.
+                            </p>
+                        </article>
+
+                        <!-- Project 6 -->
+                        <article class="project-card project-wide reveal" x-data
+                            x-intersect.once="$el.classList.add('is-visible')">
+                            <a class="project-visual visual-one" href="#work"
+                                aria-label="Grocery Store Management System project">
+                                <div class="visual-label">PROJECT / 06</div>
+                                <div class="visual-shape shape-one"></div>
+                                <div class="visual-shape shape-two"></div>
+                                <div class="visual-word">GS<span>+</span></div>
+                                <span class="visual-open">↗</span>
+                            </a>
+                            <div class="project-info">
+                                <div>
+                                    <p class="project-type">FULL-STACK · END TO END</p>
+                                    <h3>Grocery Store Management System</h3>
+                                </div>
+                                <span class="project-index">06</span>
+                            </div>
+                            <p class="project-description">
+                                A comprehensive grocery management system, delivered end to end, from requirements to
+                                deployment.
+                            </p>
+                        </article>
+                    </div>
+                </div>
+            </section>
+
+            <!-- APPROACH -->
+            <section class="content-section approach-section section-wrap" id="approach">
+                <div class="section-heading reveal" x-data x-intersect.once="$el.classList.add('is-visible')">
+                    <p class="section-kicker">
+                        04 / <span>APPROACH</span>
+                    </p>
+                    <h2>
+                        The details make<br />the <em class="accent">difference.</em>
+                    </h2>
+                </div>
+                <div class="principles-grid">
+                    <article class="principle reveal" x-data x-intersect.once="$el.classList.add('is-visible')">
+                        <span class="principle-number">01</span>
+                        <div class="principle-icon" aria-hidden="true">
+                            <svg viewBox="0 0 24 24">
+                                <circle cx="12" cy="12" r="9" />
+                                <circle cx="12" cy="12" r="3" />
+                            </svg>
+                        </div>
+                        <h3>Clarity</h3>
+                        <p>
+                            Start with the essential. Make the message easy to understand
+                            and the next step easy to see.
+                        </p>
+                    </article>
+                    <article class="principle reveal" x-data x-intersect.once="$el.classList.add('is-visible')">
+                        <span class="principle-number">02</span>
+                        <div class="principle-icon" aria-hidden="true">
+                            <svg viewBox="0 0 24 24">
+                                <path d="M4 20l1-4L16 5l3 3L8 19z" />
+                                <path d="M14 7l3 3" />
+                            </svg>
+                        </div>
+                        <h3>Craft</h3>
+                        <p>
+                            Care about the small things: structure, rhythm, consistency, and
+                            how everything comes together.
+                        </p>
+                    </article>
+                    <article class="principle reveal" x-data x-intersect.once="$el.classList.add('is-visible')">
+                        <span class="principle-number">03</span>
+                        <div class="principle-icon" aria-hidden="true">
+                            <svg viewBox="0 0 24 24">
+                                <circle cx="12" cy="12" r="9" />
+                                <path d="M15.5 8.5l-2 5-5 2 2-5z" />
+                            </svg>
+                        </div>
+                        <h3>Curiosity</h3>
+                        <p>
+                            Stay open to new perspectives, ask better questions, and keep
+                            finding room to improve.
+                        </p>
+                    </article>
+                </div>
+            </section>
+
+            <!-- CONTACT -->
+            <!-- Formspree handles delivery and the CAPTCHA (enabled in the Formspree dashboard) -->
+            <section class="contact-section" id="contact">
+                <div class="section-wrap contact-inner reveal" x-data
+                    x-intersect.once="$el.classList.add('is-visible')">
+                    <div style="align-self: flex-start;">
+                        <p class="section-kicker">
+                            05 / <span>CONTACT</span>
+                        </p>
+                        <h2>
+                            Have something<br />in <em class="accent">mind?</em>
+                        </h2>
+                    </div>
+                    <div class="contact-copy">
+                        <p>
+                            Have a project, an idea, or simply want to say hello? I’d be
+                            glad to hear from you.
+                        </p>
+                        <form class="contact-form" action="https://formspree.io/f/xblkjrqp" method="POST"
+                            x-data="{ sending: false }" @submit="sending = true">
+                            <label>NAME
+                                <input type="text" name="name" autocomplete="name" required>
+                            </label>
+                            <label>EMAIL
+                                <input type="email" name="email" autocomplete="email" required>
+                            </label>
+                            <label>MESSAGE
+                                <textarea name="message" rows="4" required></textarea>
+                            </label>
+                            <!-- Honeypot: bots fill it, people never see it -->
+                            <input class="hp" type="text" name="_gotcha" tabindex="-1" autocomplete="off"
+                                aria-hidden="true">
+                            <button class="button button-light" type="submit" :disabled="sending">
+                                <span x-text="sending ? 'Sending…' : 'Send message'">Send message</span>
+                                <span class="button-arrow" aria-hidden="true">↗</span>
+                            </button>
+                        </form>
+                        <a class="contact-mail"
+                            href="mailto:im.abdulmalik.a@outlook.com">im.abdulmalik.a@outlook.com</a>
+                    </div>
+                    <div class="contact-decoration" aria-hidden="true">AA</div>
+                </div>
+            </section>
+        </main>
+
+        <!-- FOOTER -->
+        <footer class="site-footer section-wrap">
+            <p>
+                Built with intention. © <span x-data x-text="new Date().getFullYear()">2026</span> Abdulmalik Ali
+            </p>
+            <a href="#home" class="back-to-top"><span>Back to top</span> ↑</a>
+        </footer>
+    </div>
 </body>
+
 </html>
